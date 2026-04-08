@@ -1,0 +1,13 @@
+name: nutri_funnel
+version: '1.0.0'
+profile: nutri_funnel
+
+model-paths: ["models"]
+target-path: "target"
+
+models:
+  yazio_funnel:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,2451 @@
+[0m12:18:23.419810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF62F2D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF636ACD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF636AD90>]}
+
+
+============================== 12:18:23.453513 | 6b602d6a-1c07-4223-b84e-21a6021415d0 ==============================
+[0m12:18:23.453513 [info ] [MainThread]: Running with dbt=1.11.7
+[0m12:18:23.453513 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m12:18:24.168377 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF63D2A50>]}
+[0m12:18:24.251355 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF1A935D0>]}
+[0m12:18:24.276358 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m12:18:24.868072 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m12:18:24.868072 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m12:18:24.868072 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF63917D0>]}
+[0m12:18:26.389427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF6542B90>]}
+[0m12:18:26.480865 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m12:18:26.490991 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m12:18:26.729173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF6574550>]}
+[0m12:18:26.729173 [info ] [MainThread]: Found 3 models, 475 macros
+[0m12:18:26.731704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF65FC0D0>]}
+[0m12:18:26.731704 [info ] [MainThread]: 
+[0m12:18:26.731704 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m12:18:26.737407 [info ] [MainThread]: 
+[0m12:18:26.737407 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m12:18:26.748362 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m12:18:26.962458 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m12:18:26.970749 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m12:18:26.971131 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:18:27.054635 [debug] [ThreadPool]: SQL status: OK in 0.084 seconds
+[0m12:18:27.054635 [debug] [ThreadPool]: On list_events: Close
+[0m12:18:27.054635 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m12:18:27.054635 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m12:18:27.062754 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m12:18:27.062754 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m12:18:27.062754 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:18:27.070701 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m12:18:27.070701 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m12:18:27.070701 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m12:18:27.070701 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:18:27.070701 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m12:18:27.070701 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m12:18:27.070701 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:18:27.070701 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m12:18:27.078625 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m12:18:27.078625 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m12:18:27.079872 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:18:27.079872 [debug] [ThreadPool]: On create_events_main: Close
+[0m12:18:27.079872 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m12:18:27.088501 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m12:18:27.088501 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m12:18:27.088501 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:18:27.088501 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:18:27.088501 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m12:18:27.088501 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m12:18:27.096862 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m12:18:27.103452 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m12:18:27.111800 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m12:18:27.111800 [debug] [ThreadPool]: On list_events_main: Close
+[0m12:18:27.114347 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF6455250>]}
+[0m12:18:27.114347 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:18:27.114347 [debug] [MainThread]: On master: BEGIN
+[0m12:18:27.114347 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:18:27.114347 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m12:18:27.114347 [debug] [MainThread]: On master: COMMIT
+[0m12:18:27.114347 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:18:27.114347 [debug] [MainThread]: On master: COMMIT
+[0m12:18:27.114347 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:18:27.120048 [debug] [MainThread]: On master: Close
+[0m12:18:27.139374 [debug] [Thread-1 (]: Began running node model.yazio_funnel.stg_events
+[0m12:18:27.139374 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m12:18:27.139374 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.yazio_funnel.stg_events'
+[0m12:18:27.139374 [debug] [Thread-1 (]: Began compiling node model.yazio_funnel.stg_events
+[0m12:18:27.146742 [debug] [Thread-1 (]: Writing injected SQL for node "model.yazio_funnel.stg_events"
+[0m12:18:27.153376 [debug] [Thread-1 (]: Began executing node model.yazio_funnel.stg_events
+[0m12:18:27.188083 [debug] [Thread-1 (]: Writing runtime sql for node "model.yazio_funnel.stg_events"
+[0m12:18:27.188083 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m12:18:27.194978 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: BEGIN
+[0m12:18:27.194978 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m12:18:27.197022 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:18:27.197022 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m12:18:27.197022 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m12:18:27.197022 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:18:27.204799 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m12:18:27.204799 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m12:18:27.204799 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:18:27.221572 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m12:18:27.221572 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m12:18:27.221572 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m12:18:27.228211 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m12:18:27.229844 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m12:18:27.236478 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m12:18:27.236478 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:18:27.238416 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: Close
+[0m12:18:27.246461 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF6E63950>]}
+[0m12:18:27.246461 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.10s]
+[0m12:18:27.253140 [debug] [Thread-1 (]: Finished running node model.yazio_funnel.stg_events
+[0m12:18:27.255773 [debug] [Thread-3 (]: Began running node model.yazio_funnel.fct_ab_test
+[0m12:18:27.255773 [debug] [Thread-4 (]: Began running node model.yazio_funnel.fct_funnel
+[0m12:18:27.255773 [info ] [Thread-3 (]: 2 of 3 START sql table model main.fct_ab_test .................................. [RUN]
+[0m12:18:27.255773 [info ] [Thread-4 (]: 3 of 3 START sql table model main.fct_funnel ................................... [RUN]
+[0m12:18:27.255773 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_ab_test'
+[0m12:18:27.255773 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_funnel'
+[0m12:18:27.261486 [debug] [Thread-3 (]: Began compiling node model.yazio_funnel.fct_ab_test
+[0m12:18:27.261486 [debug] [Thread-4 (]: Began compiling node model.yazio_funnel.fct_funnel
+[0m12:18:27.263685 [debug] [Thread-3 (]: Writing injected SQL for node "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.271739 [debug] [Thread-4 (]: Writing injected SQL for node "model.yazio_funnel.fct_funnel"
+[0m12:18:27.271739 [debug] [Thread-3 (]: Began executing node model.yazio_funnel.fct_ab_test
+[0m12:18:27.278079 [debug] [Thread-4 (]: Began executing node model.yazio_funnel.fct_funnel
+[0m12:18:27.304494 [debug] [Thread-3 (]: Writing runtime sql for node "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.304494 [debug] [Thread-4 (]: Writing runtime sql for node "model.yazio_funnel.fct_funnel"
+[0m12:18:27.311340 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.311340 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m12:18:27.313550 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: BEGIN
+[0m12:18:27.313550 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: BEGIN
+[0m12:18:27.313550 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m12:18:27.313550 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m12:18:27.313550 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m12:18:27.313550 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m12:18:27.313550 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.313550 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m12:18:27.319627 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_ab_test__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+    );
+  
+  
+[0m12:18:27.319627 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_funnel__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+    );
+  
+  
+[0m12:18:27.355187 [debug] [Thread-3 (]: SQL status: OK in 0.038 seconds
+[0m12:18:27.364355 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.369717 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m12:18:27.371226 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:18:27.377872 [debug] [Thread-4 (]: SQL status: OK in 0.055 seconds
+[0m12:18:27.377872 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m12:18:27.380005 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m12:18:27.380005 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.380005 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m12:18:27.380005 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m12:18:27.386299 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m12:18:27.388775 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m12:18:27.388775 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m12:18:27.388775 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m12:18:27.388775 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m12:18:27.388775 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m12:18:27.394526 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m12:18:27.396877 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:18:27.396877 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m12:18:27.396877 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: Close
+[0m12:18:27.404581 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m12:18:27.404581 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF6E98690>]}
+[0m12:18:27.404581 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m12:18:27.404581 [info ] [Thread-3 (]: 2 of 3 OK created sql table model main.fct_ab_test ............................. [[32mOK[0m in 0.15s]
+[0m12:18:27.404581 [debug] [Thread-3 (]: Finished running node model.yazio_funnel.fct_ab_test
+[0m12:18:27.404581 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m12:18:27.411230 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: Close
+[0m12:18:27.413308 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b602d6a-1c07-4223-b84e-21a6021415d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF63C3B90>]}
+[0m12:18:27.413308 [info ] [Thread-4 (]: 3 of 3 OK created sql table model main.fct_funnel .............................. [[32mOK[0m in 0.16s]
+[0m12:18:27.413308 [debug] [Thread-4 (]: Finished running node model.yazio_funnel.fct_funnel
+[0m12:18:27.413308 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:18:27.413308 [debug] [MainThread]: On master: BEGIN
+[0m12:18:27.419498 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m12:18:27.419498 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m12:18:27.419498 [debug] [MainThread]: On master: COMMIT
+[0m12:18:27.421806 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:18:27.421806 [debug] [MainThread]: On master: COMMIT
+[0m12:18:27.421806 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:18:27.421806 [debug] [MainThread]: On master: Close
+[0m12:18:27.421806 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m12:18:27.421806 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m12:18:27.421806 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m12:18:27.421806 [debug] [MainThread]: Connection 'model.yazio_funnel.stg_events' was properly closed.
+[0m12:18:27.421806 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_ab_test' was properly closed.
+[0m12:18:27.427800 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_funnel' was properly closed.
+[0m12:18:27.427800 [info ] [MainThread]: 
+[0m12:18:27.429547 [info ] [MainThread]: Finished running 2 table models, 1 view model in 0 hours 0 minutes and 0.69 seconds (0.69s).
+[0m12:18:27.429547 [debug] [MainThread]: Command end result
+[0m12:18:27.462799 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m12:18:27.462799 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m12:18:27.477677 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m12:18:27.477677 [info ] [MainThread]: 
+[0m12:18:27.479582 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m12:18:27.479582 [info ] [MainThread]: 
+[0m12:18:27.479582 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m12:18:27.479582 [debug] [MainThread]: Command `dbt run` succeeded at 12:18:27.479582 after 4.24 seconds
+[0m12:18:27.479582 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF62F2950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF62F3850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBF50D63D0>]}
+[0m12:18:27.479582 [debug] [MainThread]: Flushing usage events
+[0m12:18:28.370550 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:18:40.737756 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548A902A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548A5AB5D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548A900590>]}
+
+
+============================== 12:18:40.739734 | e155961a-5f89-4777-a10e-2468cc06d119 ==============================
+[0m12:18:40.739734 [info ] [MainThread]: Running with dbt=1.11.7
+[0m12:18:40.739734 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt test', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m12:18:41.147488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e155961a-5f89-4777-a10e-2468cc06d119', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548A0FE090>]}
+[0m12:18:41.238116 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e155961a-5f89-4777-a10e-2468cc06d119', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025487061C50>]}
+[0m12:18:41.238116 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m12:18:41.704632 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m12:18:41.861147 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:18:41.861147 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m12:18:41.861147 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:18:41.904048 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e155961a-5f89-4777-a10e-2468cc06d119', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548B996150>]}
+[0m12:18:41.985410 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m12:18:41.994119 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m12:18:42.068991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e155961a-5f89-4777-a10e-2468cc06d119', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548C0AEF10>]}
+[0m12:18:42.068991 [info ] [MainThread]: Found 3 models, 475 macros
+[0m12:18:42.068991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e155961a-5f89-4777-a10e-2468cc06d119', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548A900310>]}
+[0m12:18:42.068991 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:18:42.078559 [debug] [MainThread]: Command end result
+[0m12:18:42.144821 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m12:18:42.154184 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m12:18:42.162215 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m12:18:42.162215 [debug] [MainThread]: Command `dbt test` succeeded at 12:18:42.162215 after 1.62 seconds
+[0m12:18:42.162215 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548BDC2610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002548BDC2F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254898A17D0>]}
+[0m12:18:42.162215 [debug] [MainThread]: Flushing usage events
+[0m12:18:42.927471 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:02:13.447551 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E447590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E420690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E4222D0>]}
+
+
+============================== 13:02:13.452498 | 54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed ==============================
+[0m13:02:13.452498 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:02:13.452498 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:02:13.818399 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E4AF950>]}
+[0m13:02:13.892317 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020729B73310>]}
+[0m13:02:13.900147 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:02:14.349322 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m13:02:14.517116 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:02:14.517116 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:02:14.517116 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:02:14.567160 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E98C5D0>]}
+[0m13:02:14.658474 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:02:14.667086 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:02:14.700293 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E99AC10>]}
+[0m13:02:14.700293 [info ] [MainThread]: Found 3 models, 475 macros
+[0m13:02:14.700293 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072E98DB10>]}
+[0m13:02:14.700293 [info ] [MainThread]: 
+[0m13:02:14.700293 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:02:14.700293 [info ] [MainThread]: 
+[0m13:02:14.706988 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:02:14.716498 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m13:02:14.915663 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m13:02:14.915663 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m13:02:14.915663 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:02:14.948654 [debug] [ThreadPool]: SQL status: OK in 0.034 seconds
+[0m13:02:14.948654 [debug] [ThreadPool]: On list_events: Close
+[0m13:02:14.948654 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m13:02:14.948654 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m13:02:14.957074 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:14.957074 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m13:02:14.957074 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:02:14.965391 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:02:14.965391 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:14.965391 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m13:02:14.965391 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:02:14.965391 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:14.965391 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m13:02:14.965391 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:02:14.965391 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:02:14.965391 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:14.965391 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:02:14.965391 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:02:14.973657 [debug] [ThreadPool]: On create_events_main: Close
+[0m13:02:14.973657 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m13:02:14.981915 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:02:14.981915 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m13:02:14.981915 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:02:14.981915 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:02:14.981915 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:02:14.981915 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m13:02:14.994697 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m13:02:14.994697 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m13:02:14.998560 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m13:02:14.998560 [debug] [ThreadPool]: On list_events_main: Close
+[0m13:02:14.998560 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020729E0ED10>]}
+[0m13:02:14.998560 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:14.998560 [debug] [MainThread]: On master: BEGIN
+[0m13:02:14.998560 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:02:14.998560 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:02:14.998560 [debug] [MainThread]: On master: COMMIT
+[0m13:02:14.998560 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:14.998560 [debug] [MainThread]: On master: COMMIT
+[0m13:02:14.998560 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:02:14.998560 [debug] [MainThread]: On master: Close
+[0m13:02:15.006860 [debug] [Thread-1 (]: Began running node model.yazio_funnel.stg_events
+[0m13:02:15.006860 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m13:02:15.006860 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.yazio_funnel.stg_events'
+[0m13:02:15.006860 [debug] [Thread-1 (]: Began compiling node model.yazio_funnel.stg_events
+[0m13:02:15.019864 [debug] [Thread-1 (]: Writing injected SQL for node "model.yazio_funnel.stg_events"
+[0m13:02:15.023982 [debug] [Thread-1 (]: Began executing node model.yazio_funnel.stg_events
+[0m13:02:15.064632 [debug] [Thread-1 (]: Writing runtime sql for node "model.yazio_funnel.stg_events"
+[0m13:02:15.064632 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:15.064632 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: BEGIN
+[0m13:02:15.064632 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:02:15.064632 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:02:15.064632 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:15.073118 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m13:02:15.073118 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:02:15.081218 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:15.082872 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events" rename to "stg_events__dbt_backup"
+[0m13:02:15.082872 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:02:15.082872 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:15.082872 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m13:02:15.089691 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:02:15.106285 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:02:15.106285 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:15.106285 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:02:15.108441 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:02:15.116162 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:15.116162 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m13:02:15.116162 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:02:15.122920 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: Close
+[0m13:02:15.124627 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072EDE7090>]}
+[0m13:02:15.124627 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.12s]
+[0m13:02:15.124627 [debug] [Thread-1 (]: Finished running node model.yazio_funnel.stg_events
+[0m13:02:15.124627 [debug] [Thread-3 (]: Began running node model.yazio_funnel.fct_ab_test
+[0m13:02:15.131195 [debug] [Thread-4 (]: Began running node model.yazio_funnel.fct_funnel
+[0m13:02:15.131195 [info ] [Thread-3 (]: 2 of 3 START sql table model main.fct_ab_test .................................. [RUN]
+[0m13:02:15.132925 [info ] [Thread-4 (]: 3 of 3 START sql table model main.fct_funnel ................................... [RUN]
+[0m13:02:15.132925 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_ab_test'
+[0m13:02:15.132925 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_funnel'
+[0m13:02:15.132925 [debug] [Thread-3 (]: Began compiling node model.yazio_funnel.fct_ab_test
+[0m13:02:15.132925 [debug] [Thread-4 (]: Began compiling node model.yazio_funnel.fct_funnel
+[0m13:02:15.141174 [debug] [Thread-3 (]: Writing injected SQL for node "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.142414 [debug] [Thread-4 (]: Writing injected SQL for node "model.yazio_funnel.fct_funnel"
+[0m13:02:15.147720 [debug] [Thread-3 (]: Began executing node model.yazio_funnel.fct_ab_test
+[0m13:02:15.147720 [debug] [Thread-4 (]: Began executing node model.yazio_funnel.fct_funnel
+[0m13:02:15.172793 [debug] [Thread-3 (]: Writing runtime sql for node "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.174503 [debug] [Thread-4 (]: Writing runtime sql for node "model.yazio_funnel.fct_funnel"
+[0m13:02:15.174503 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.181145 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.174503 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: BEGIN
+[0m13:02:15.181145 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: BEGIN
+[0m13:02:15.183060 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:02:15.183060 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:02:15.183060 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:02:15.183060 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:02:15.183060 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.183060 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.183060 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_ab_test__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+    );
+  
+  
+[0m13:02:15.183060 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_funnel__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+    );
+  
+  
+[0m13:02:15.203064 [debug] [Thread-3 (]: SQL status: OK in 0.014 seconds
+[0m13:02:15.214386 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.217244 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:02:15.222652 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m13:02:15.224894 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.224894 [debug] [Thread-4 (]: SQL status: OK in 0.037 seconds
+[0m13:02:15.224894 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:02:15.224894 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.224894 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:02:15.224894 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:15.234183 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.234183 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m13:02:15.234183 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test" rename to "fct_ab_test__dbt_backup"
+[0m13:02:15.239336 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.239336 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:02:15.241728 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:15.247728 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.247728 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m13:02:15.250250 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m13:02:15.256055 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.256055 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel" rename to "fct_funnel__dbt_backup"
+[0m13:02:15.258517 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:15.264421 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:02:15.264421 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m13:02:15.266322 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.266322 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.272610 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:02:15.272610 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m13:02:15.275147 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:02:15.275147 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:02:15.275147 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m13:02:15.275147 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.282541 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:15.282541 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:02:15.282541 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m13:02:15.282541 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:02:15.289312 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:15.291479 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m13:02:15.291479 [debug] [Thread-3 (]: SQL status: OK in 0.009 seconds
+[0m13:02:15.291479 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: Close
+[0m13:02:15.291479 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m13:02:15.297650 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072FF5F510>]}
+[0m13:02:15.300115 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: Close
+[0m13:02:15.300115 [info ] [Thread-3 (]: 2 of 3 OK created sql table model main.fct_ab_test ............................. [[32mOK[0m in 0.16s]
+[0m13:02:15.300115 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '54a0c00a-ce70-4ab5-b00c-9c9b0ef355ed', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002072FF5D810>]}
+[0m13:02:15.300115 [debug] [Thread-3 (]: Finished running node model.yazio_funnel.fct_ab_test
+[0m13:02:15.300115 [info ] [Thread-4 (]: 3 of 3 OK created sql table model main.fct_funnel .............................. [[32mOK[0m in 0.17s]
+[0m13:02:15.307397 [debug] [Thread-4 (]: Finished running node model.yazio_funnel.fct_funnel
+[0m13:02:15.309335 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:15.309335 [debug] [MainThread]: On master: BEGIN
+[0m13:02:15.309335 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:02:15.309335 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:02:15.309335 [debug] [MainThread]: On master: COMMIT
+[0m13:02:15.314105 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:15.314105 [debug] [MainThread]: On master: COMMIT
+[0m13:02:15.315696 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:02:15.316417 [debug] [MainThread]: On master: Close
+[0m13:02:15.316417 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:02:15.316417 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m13:02:15.316417 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m13:02:15.316417 [debug] [MainThread]: Connection 'model.yazio_funnel.stg_events' was properly closed.
+[0m13:02:15.316417 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_ab_test' was properly closed.
+[0m13:02:15.316417 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_funnel' was properly closed.
+[0m13:02:15.316417 [info ] [MainThread]: 
+[0m13:02:15.316417 [info ] [MainThread]: Finished running 2 table models, 1 view model in 0 hours 0 minutes and 0.62 seconds (0.62s).
+[0m13:02:15.324123 [debug] [MainThread]: Command end result
+[0m13:02:15.349280 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:02:15.357889 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:02:15.366467 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m13:02:15.366467 [info ] [MainThread]: 
+[0m13:02:15.366467 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:02:15.372436 [info ] [MainThread]: 
+[0m13:02:15.372436 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m13:02:15.374445 [debug] [MainThread]: Command `dbt run` succeeded at 13:02:15.374445 after 2.11 seconds
+[0m13:02:15.374445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020727E4EB50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020727E4E7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020727E4EC90>]}
+[0m13:02:15.374445 [debug] [MainThread]: Flushing usage events
+[0m13:02:16.197469 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:13:26.444444 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B993ADD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B5041990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B9910F50>]}
+
+
+============================== 13:13:26.444444 | 0ec019e8-4784-480f-a3c8-d8798f7b1fce ==============================
+[0m13:13:26.444444 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:13:26.450796 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:13:26.865584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B999D750>]}
+[0m13:13:26.945503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B5063F90>]}
+[0m13:13:26.945503 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:13:27.398649 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m13:13:27.508880 [info ] [MainThread]: Unable to do partial parsing because profile has changed
+[0m13:13:27.508880 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B791A150>]}
+[0m13:13:28.908911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B9910590>]}
+[0m13:13:28.987595 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:13:28.987595 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:13:29.028613 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151BA0C0990>]}
+[0m13:13:29.028613 [info ] [MainThread]: Found 3 models, 475 macros
+[0m13:13:29.028613 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B9FF5690>]}
+[0m13:13:29.028613 [info ] [MainThread]: 
+[0m13:13:29.028613 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:13:29.028613 [info ] [MainThread]: 
+[0m13:13:29.028613 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:13:29.046899 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m13:13:29.181041 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m13:13:29.181041 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m13:13:29.187112 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:13:29.222010 [debug] [ThreadPool]: SQL status: OK in 0.037 seconds
+[0m13:13:29.222010 [debug] [ThreadPool]: On list_events: Close
+[0m13:13:29.222010 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m13:13:29.222010 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m13:13:29.230833 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:13:29.230833 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m13:13:29.237145 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:13:29.237145 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:13:29.240186 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:13:29.240186 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m13:13:29.240186 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:13:29.240186 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:13:29.240186 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m13:13:29.240186 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:13:29.240186 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:13:29.240186 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:13:29.245713 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:13:29.245713 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:13:29.245713 [debug] [ThreadPool]: On create_events_main: Close
+[0m13:13:29.247614 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m13:13:29.255339 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:13:29.255339 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m13:13:29.255339 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:13:29.255339 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:13:29.255339 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:13:29.255339 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m13:13:29.262042 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m13:13:29.264020 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m13:13:29.264020 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m13:13:29.264020 [debug] [ThreadPool]: On list_events_main: Close
+[0m13:13:29.264020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B9A1EFD0>]}
+[0m13:13:29.264020 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:13:29.264020 [debug] [MainThread]: On master: BEGIN
+[0m13:13:29.270400 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:13:29.270400 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:13:29.270400 [debug] [MainThread]: On master: COMMIT
+[0m13:13:29.272238 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:13:29.272238 [debug] [MainThread]: On master: COMMIT
+[0m13:13:29.272238 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:13:29.272238 [debug] [MainThread]: On master: Close
+[0m13:13:29.283189 [debug] [Thread-1 (]: Began running node model.yazio_funnel.stg_events
+[0m13:13:29.285323 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m13:13:29.286880 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.yazio_funnel.stg_events'
+[0m13:13:29.286880 [debug] [Thread-1 (]: Began compiling node model.yazio_funnel.stg_events
+[0m13:13:29.297803 [debug] [Thread-1 (]: Writing injected SQL for node "model.yazio_funnel.stg_events"
+[0m13:13:29.297803 [debug] [Thread-1 (]: Began executing node model.yazio_funnel.stg_events
+[0m13:13:29.340149 [debug] [Thread-1 (]: Writing runtime sql for node "model.yazio_funnel.stg_events"
+[0m13:13:29.340149 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:13:29.340149 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: BEGIN
+[0m13:13:29.340149 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:13:29.345599 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.345599 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:13:29.347867 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m13:13:29.347867 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:13:29.355299 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:13:29.355299 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events" rename to "stg_events__dbt_backup"
+[0m13:13:29.355299 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:13:29.362003 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:13:29.363737 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m13:13:29.363737 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:13:29.380087 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:13:29.380087 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:13:29.380087 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:13:29.380087 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.388733 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:13:29.388733 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m13:13:29.388733 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:13:29.396875 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: Close
+[0m13:13:29.396875 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151BA464510>]}
+[0m13:13:29.396875 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.11s]
+[0m13:13:29.403773 [debug] [Thread-1 (]: Finished running node model.yazio_funnel.stg_events
+[0m13:13:29.405752 [debug] [Thread-3 (]: Began running node model.yazio_funnel.fct_ab_test
+[0m13:13:29.405752 [debug] [Thread-4 (]: Began running node model.yazio_funnel.fct_funnel
+[0m13:13:29.405752 [info ] [Thread-3 (]: 2 of 3 START sql table model main.fct_ab_test .................................. [RUN]
+[0m13:13:29.405752 [info ] [Thread-4 (]: 3 of 3 START sql table model main.fct_funnel ................................... [RUN]
+[0m13:13:29.405752 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_ab_test'
+[0m13:13:29.405752 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_funnel'
+[0m13:13:29.405752 [debug] [Thread-3 (]: Began compiling node model.yazio_funnel.fct_ab_test
+[0m13:13:29.405752 [debug] [Thread-4 (]: Began compiling node model.yazio_funnel.fct_funnel
+[0m13:13:29.414182 [debug] [Thread-3 (]: Writing injected SQL for node "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.414182 [debug] [Thread-4 (]: Writing injected SQL for node "model.yazio_funnel.fct_funnel"
+[0m13:13:29.420221 [debug] [Thread-3 (]: Began executing node model.yazio_funnel.fct_ab_test
+[0m13:13:29.429900 [debug] [Thread-4 (]: Began executing node model.yazio_funnel.fct_funnel
+[0m13:13:29.446635 [debug] [Thread-3 (]: Writing runtime sql for node "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.453472 [debug] [Thread-4 (]: Writing runtime sql for node "model.yazio_funnel.fct_funnel"
+[0m13:13:29.455562 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.455562 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: BEGIN
+[0m13:13:29.455562 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.455562 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:13:29.455562 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: BEGIN
+[0m13:13:29.455562 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.455562 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:13:29.455562 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.461896 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.461896 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_ab_test__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+    );
+  
+  
+[0m13:13:29.461896 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.464021 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_funnel__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+    );
+  
+  
+[0m13:13:29.483830 [debug] [Thread-3 (]: SQL status: OK in 0.019 seconds
+[0m13:13:29.495037 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.495037 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:13:29.505623 [debug] [Thread-3 (]: SQL status: OK in 0.008 seconds
+[0m13:13:29.505623 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.505623 [debug] [Thread-4 (]: SQL status: OK in 0.044 seconds
+[0m13:13:29.505623 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:13:29.511675 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.511675 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:13:29.513879 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.513879 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.513879 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m13:13:29.520022 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test" rename to "fct_ab_test__dbt_backup"
+[0m13:13:29.522396 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.522396 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:13:29.522396 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:13:29.528332 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.528332 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m13:13:29.529863 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m13:13:29.529863 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.529863 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel" rename to "fct_funnel__dbt_backup"
+[0m13:13:29.529863 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:13:29.536877 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:13:29.540035 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:13:29.546483 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.546483 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.546483 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m13:13:29.546483 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:13:29.546483 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:13:29.555585 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:13:29.555585 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m13:13:29.555585 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.555585 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:13:29.555585 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:13:29.561498 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m13:13:29.563709 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.563709 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:13:29.563709 [debug] [Thread-3 (]: SQL status: OK in 0.005 seconds
+[0m13:13:29.563709 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m13:13:29.569983 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: Close
+[0m13:13:29.571532 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151BB5D8410>]}
+[0m13:13:29.571532 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:13:29.571532 [info ] [Thread-3 (]: 2 of 3 OK created sql table model main.fct_ab_test ............................. [[32mOK[0m in 0.17s]
+[0m13:13:29.571532 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: Close
+[0m13:13:29.571532 [debug] [Thread-3 (]: Finished running node model.yazio_funnel.fct_ab_test
+[0m13:13:29.571532 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0ec019e8-4784-480f-a3c8-d8798f7b1fce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151BB5CD9D0>]}
+[0m13:13:29.578297 [info ] [Thread-4 (]: 3 of 3 OK created sql table model main.fct_funnel .............................. [[32mOK[0m in 0.17s]
+[0m13:13:29.580281 [debug] [Thread-4 (]: Finished running node model.yazio_funnel.fct_funnel
+[0m13:13:29.580281 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:13:29.580281 [debug] [MainThread]: On master: BEGIN
+[0m13:13:29.580281 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:13:29.580281 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:13:29.580281 [debug] [MainThread]: On master: COMMIT
+[0m13:13:29.580281 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:13:29.586634 [debug] [MainThread]: On master: COMMIT
+[0m13:13:29.586634 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:13:29.588577 [debug] [MainThread]: On master: Close
+[0m13:13:29.588577 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:13:29.588577 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m13:13:29.588577 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m13:13:29.588577 [debug] [MainThread]: Connection 'model.yazio_funnel.stg_events' was properly closed.
+[0m13:13:29.588577 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_ab_test' was properly closed.
+[0m13:13:29.588577 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_funnel' was properly closed.
+[0m13:13:29.588577 [info ] [MainThread]: 
+[0m13:13:29.588577 [info ] [MainThread]: Finished running 2 table models, 1 view model in 0 hours 0 minutes and 0.56 seconds (0.56s).
+[0m13:13:29.594816 [debug] [MainThread]: Command end result
+[0m13:13:29.621167 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:13:29.621167 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:13:29.636478 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m13:13:29.638175 [info ] [MainThread]: 
+[0m13:13:29.638175 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:13:29.640187 [info ] [MainThread]: 
+[0m13:13:29.640187 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m13:13:29.640187 [debug] [MainThread]: Command `dbt run` succeeded at 13:13:29.640187 after 3.40 seconds
+[0m13:13:29.640187 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B98BEAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B86D9D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151B86A5C90>]}
+[0m13:13:29.640187 [debug] [MainThread]: Flushing usage events
+[0m13:13:30.362857 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:21:46.158597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0A8E1DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F173010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F173150>]}
+
+
+============================== 13:21:46.167380 | b2ba70ae-3cf3-4e85-9c4a-529def9192eb ==============================
+[0m13:21:46.167380 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:21:46.167380 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --profiles-dir .', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:21:46.607952 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F44B1D0>]}
+[0m13:21:46.699136 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0A910090>]}
+[0m13:21:46.707849 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:21:47.173947 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m13:21:47.356541 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:21:47.356541 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:21:47.356541 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:21:47.406755 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F6C5B50>]}
+[0m13:21:47.506761 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:21:47.506761 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:21:47.545958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F46A1D0>]}
+[0m13:21:47.545958 [info ] [MainThread]: Found 3 models, 475 macros
+[0m13:21:47.548703 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F81E210>]}
+[0m13:21:47.548703 [info ] [MainThread]: 
+[0m13:21:47.548703 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:21:47.548703 [info ] [MainThread]: 
+[0m13:21:47.548703 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:21:47.564804 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m13:21:47.764419 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m13:21:47.764419 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m13:21:47.764419 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:21:47.806491 [debug] [ThreadPool]: SQL status: OK in 0.042 seconds
+[0m13:21:47.806491 [debug] [ThreadPool]: On list_events: Close
+[0m13:21:47.806491 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m13:21:47.806491 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m13:21:47.820460 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:21:47.820460 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m13:21:47.820460 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:21:47.822480 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:21:47.822480 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:21:47.822480 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m13:21:47.822480 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:21:47.822480 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:21:47.822480 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m13:21:47.822480 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:21:47.828921 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:21:47.828921 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:21:47.832021 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:21:47.832021 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:21:47.832021 [debug] [ThreadPool]: On create_events_main: Close
+[0m13:21:47.832021 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m13:21:47.837889 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:21:47.837889 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m13:21:47.837889 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:21:47.845729 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:21:47.845729 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:21:47.846417 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m13:21:47.846417 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m13:21:47.846417 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m13:21:47.853708 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m13:21:47.854021 [debug] [ThreadPool]: On list_events_main: Close
+[0m13:21:47.854021 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0F65D690>]}
+[0m13:21:47.854021 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:21:47.854021 [debug] [MainThread]: On master: BEGIN
+[0m13:21:47.854021 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:21:47.854021 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:21:47.854021 [debug] [MainThread]: On master: COMMIT
+[0m13:21:47.864245 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:21:47.864245 [debug] [MainThread]: On master: COMMIT
+[0m13:21:47.864245 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:21:47.864245 [debug] [MainThread]: On master: Close
+[0m13:21:47.871403 [debug] [Thread-1 (]: Began running node model.yazio_funnel.stg_events
+[0m13:21:47.873801 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m13:21:47.873801 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.yazio_funnel.stg_events'
+[0m13:21:47.873801 [debug] [Thread-1 (]: Began compiling node model.yazio_funnel.stg_events
+[0m13:21:47.882305 [debug] [Thread-1 (]: Writing injected SQL for node "model.yazio_funnel.stg_events"
+[0m13:21:47.882305 [debug] [Thread-1 (]: Began executing node model.yazio_funnel.stg_events
+[0m13:21:47.920690 [debug] [Thread-1 (]: Writing runtime sql for node "model.yazio_funnel.stg_events"
+[0m13:21:47.920690 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:21:47.928683 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: BEGIN
+[0m13:21:47.929012 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:21:47.929012 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:21:47.929012 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:21:47.929012 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m13:21:47.929012 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:21:47.937754 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:21:47.937754 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events" rename to "stg_events__dbt_backup"
+[0m13:21:47.937754 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:21:47.937754 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:21:47.937754 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m13:21:47.945862 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:21:47.954312 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:21:47.954312 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:21:47.954312 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:21:47.962751 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:21:47.971085 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:21:47.971085 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m13:21:47.971085 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:21:47.971085 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: Close
+[0m13:21:47.979438 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0FBB9CD0>]}
+[0m13:21:47.979438 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.10s]
+[0m13:21:47.979438 [debug] [Thread-1 (]: Finished running node model.yazio_funnel.stg_events
+[0m13:21:47.982571 [debug] [Thread-3 (]: Began running node model.yazio_funnel.fct_ab_test
+[0m13:21:47.982571 [debug] [Thread-4 (]: Began running node model.yazio_funnel.fct_funnel
+[0m13:21:47.982571 [info ] [Thread-3 (]: 2 of 3 START sql table model main.fct_ab_test .................................. [RUN]
+[0m13:21:47.986847 [info ] [Thread-4 (]: 3 of 3 START sql table model main.fct_funnel ................................... [RUN]
+[0m13:21:47.987199 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_ab_test'
+[0m13:21:47.987199 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_funnel'
+[0m13:21:47.987199 [debug] [Thread-3 (]: Began compiling node model.yazio_funnel.fct_ab_test
+[0m13:21:47.987199 [debug] [Thread-4 (]: Began compiling node model.yazio_funnel.fct_funnel
+[0m13:21:47.996067 [debug] [Thread-3 (]: Writing injected SQL for node "model.yazio_funnel.fct_ab_test"
+[0m13:21:47.996067 [debug] [Thread-4 (]: Writing injected SQL for node "model.yazio_funnel.fct_funnel"
+[0m13:21:47.996067 [debug] [Thread-3 (]: Began executing node model.yazio_funnel.fct_ab_test
+[0m13:21:48.012521 [debug] [Thread-4 (]: Began executing node model.yazio_funnel.fct_funnel
+[0m13:21:48.037252 [debug] [Thread-4 (]: Writing runtime sql for node "model.yazio_funnel.fct_funnel"
+[0m13:21:48.028954 [debug] [Thread-3 (]: Writing runtime sql for node "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.037252 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.037252 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: BEGIN
+[0m13:21:48.045458 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:21:48.045458 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.045458 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:21:48.045458 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: BEGIN
+[0m13:21:48.045458 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.045458 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:21:48.045458 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_funnel__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+    );
+  
+  
+[0m13:21:48.045458 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:21:48.054079 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.054079 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_ab_test__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+    );
+  
+  
+[0m13:21:48.070784 [debug] [Thread-3 (]: SQL status: OK in 0.022 seconds
+[0m13:21:48.089966 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.089966 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:21:48.098070 [debug] [Thread-3 (]: SQL status: OK in 0.009 seconds
+[0m13:21:48.105415 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.105415 [debug] [Thread-4 (]: SQL status: OK in 0.054 seconds
+[0m13:21:48.105415 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:21:48.105415 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.105415 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:21:48.105415 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:21:48.114537 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.114537 [debug] [Thread-4 (]: SQL status: OK in 0.006 seconds
+[0m13:21:48.114537 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test" rename to "fct_ab_test__dbt_backup"
+[0m13:21:48.114537 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.119943 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:21:48.119943 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:21:48.122162 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.122162 [debug] [Thread-4 (]: SQL status: OK in 0.006 seconds
+[0m13:21:48.122162 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m13:21:48.130468 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.130468 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel" rename to "fct_funnel__dbt_backup"
+[0m13:21:48.130468 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:21:48.138686 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:21:48.138686 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m13:21:48.141847 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.144909 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.147158 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:21:48.147158 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m13:21:48.147158 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:21:48.147158 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:21:48.153243 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:21:48.155426 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:21:48.155426 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.155426 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m13:21:48.155426 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:21:48.161475 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:21:48.163759 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m13:21:48.163759 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:21:48.163759 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: Close
+[0m13:21:48.169863 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m13:21:48.169863 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F10D11A10>]}
+[0m13:21:48.172205 [info ] [Thread-3 (]: 2 of 3 OK created sql table model main.fct_ab_test ............................. [[32mOK[0m in 0.18s]
+[0m13:21:48.172205 [debug] [Thread-3 (]: Finished running node model.yazio_funnel.fct_ab_test
+[0m13:21:48.172205 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m13:21:48.172205 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: Close
+[0m13:21:48.178270 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b2ba70ae-3cf3-4e85-9c4a-529def9192eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0FBB7FD0>]}
+[0m13:21:48.178270 [info ] [Thread-4 (]: 3 of 3 OK created sql table model main.fct_funnel .............................. [[32mOK[0m in 0.19s]
+[0m13:21:48.178270 [debug] [Thread-4 (]: Finished running node model.yazio_funnel.fct_funnel
+[0m13:21:48.182533 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:21:48.182533 [debug] [MainThread]: On master: BEGIN
+[0m13:21:48.182533 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:21:48.182533 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:21:48.186503 [debug] [MainThread]: On master: COMMIT
+[0m13:21:48.186503 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:21:48.186503 [debug] [MainThread]: On master: COMMIT
+[0m13:21:48.188785 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:21:48.188785 [debug] [MainThread]: On master: Close
+[0m13:21:48.188785 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:21:48.188785 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m13:21:48.188785 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m13:21:48.188785 [debug] [MainThread]: Connection 'model.yazio_funnel.stg_events' was properly closed.
+[0m13:21:48.188785 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_ab_test' was properly closed.
+[0m13:21:48.188785 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_funnel' was properly closed.
+[0m13:21:48.188785 [info ] [MainThread]: 
+[0m13:21:48.188785 [info ] [MainThread]: Finished running 2 table models, 1 view model in 0 hours 0 minutes and 0.64 seconds (0.64s).
+[0m13:21:48.198557 [debug] [MainThread]: Command end result
+[0m13:21:48.231008 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:21:48.231008 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:21:48.246572 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m13:21:48.246572 [info ] [MainThread]: 
+[0m13:21:48.248164 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:21:48.248164 [info ] [MainThread]: 
+[0m13:21:48.248164 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m13:21:48.248164 [debug] [MainThread]: Command `dbt run` succeeded at 13:21:48.248164 after 2.27 seconds
+[0m13:21:48.253131 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F0DF45A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F08C3E7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F08C3ECD0>]}
+[0m13:21:48.253131 [debug] [MainThread]: Flushing usage events
+[0m13:21:48.953165 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:02:17.068584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F48ED5210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4AD98350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4ADC5590>]}
+
+
+============================== 13:02:17.072584 | 2500a166-6306-44e0-b205-caa628011f66 ==============================
+[0m13:02:17.072584 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:02:17.072584 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:02:17.375277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4AE16BD0>]}
+[0m13:02:17.442160 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F464F05D0>]}
+[0m13:02:17.445146 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:02:17.815334 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m13:02:17.958816 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:02:17.958816 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:02:17.959818 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:02:17.993704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4B29C4D0>]}
+[0m13:02:18.062138 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:02:18.065990 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:02:18.094483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4B28EB10>]}
+[0m13:02:18.095484 [info ] [MainThread]: Found 3 models, 475 macros
+[0m13:02:18.095484 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4B23F890>]}
+[0m13:02:18.098521 [info ] [MainThread]: 
+[0m13:02:18.098521 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:02:18.099520 [info ] [MainThread]: 
+[0m13:02:18.099520 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:02:18.108002 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m13:02:18.273143 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m13:02:18.273143 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m13:02:18.274143 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:02:18.307196 [debug] [ThreadPool]: SQL status: OK in 0.034 seconds
+[0m13:02:18.309207 [debug] [ThreadPool]: On list_events: Close
+[0m13:02:18.310193 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m13:02:18.310193 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m13:02:18.316811 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:18.317775 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m13:02:18.317775 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:02:18.318788 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:02:18.319775 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:18.320775 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m13:02:18.321465 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:02:18.322006 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:18.322006 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m13:02:18.323145 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:02:18.324121 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:02:18.324121 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:02:18.325118 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:02:18.325118 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:02:18.326140 [debug] [ThreadPool]: On create_events_main: Close
+[0m13:02:18.327150 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m13:02:18.333095 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:02:18.334093 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m13:02:18.334093 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:02:18.335096 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:02:18.336097 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:02:18.336097 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m13:02:18.340282 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m13:02:18.342793 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m13:02:18.343793 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m13:02:18.343793 [debug] [ThreadPool]: On list_events_main: Close
+[0m13:02:18.345796 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F48D7ECD0>]}
+[0m13:02:18.346431 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:18.346431 [debug] [MainThread]: On master: BEGIN
+[0m13:02:18.347547 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:02:18.348556 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:02:18.348556 [debug] [MainThread]: On master: COMMIT
+[0m13:02:18.348556 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:18.349544 [debug] [MainThread]: On master: COMMIT
+[0m13:02:18.350562 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:02:18.350562 [debug] [MainThread]: On master: Close
+[0m13:02:18.355984 [debug] [Thread-1 (]: Began running node model.yazio_funnel.stg_events
+[0m13:02:18.355984 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m13:02:18.356990 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.yazio_funnel.stg_events'
+[0m13:02:18.357990 [debug] [Thread-1 (]: Began compiling node model.yazio_funnel.stg_events
+[0m13:02:18.365398 [debug] [Thread-1 (]: Writing injected SQL for node "model.yazio_funnel.stg_events"
+[0m13:02:18.366398 [debug] [Thread-1 (]: Began executing node model.yazio_funnel.stg_events
+[0m13:02:18.396663 [debug] [Thread-1 (]: Writing runtime sql for node "model.yazio_funnel.stg_events"
+[0m13:02:18.397735 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:18.397735 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: BEGIN
+[0m13:02:18.398736 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:02:18.399735 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.399735 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:18.400735 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m13:02:18.402169 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.409018 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:18.409018 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events" rename to "stg_events__dbt_backup"
+[0m13:02:18.410038 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:02:18.412919 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:18.413271 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m13:02:18.414309 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:02:18.426757 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:02:18.427759 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:18.427759 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:02:18.430367 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:02:18.435372 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:02:18.436414 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m13:02:18.438206 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.440312 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: Close
+[0m13:02:18.443313 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F48E451D0>]}
+[0m13:02:18.443313 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.08s]
+[0m13:02:18.444346 [debug] [Thread-1 (]: Finished running node model.yazio_funnel.stg_events
+[0m13:02:18.445321 [debug] [Thread-3 (]: Began running node model.yazio_funnel.fct_ab_test
+[0m13:02:18.446696 [debug] [Thread-4 (]: Began running node model.yazio_funnel.fct_funnel
+[0m13:02:18.446696 [info ] [Thread-3 (]: 2 of 3 START sql table model main.fct_ab_test .................................. [RUN]
+[0m13:02:18.447926 [info ] [Thread-4 (]: 3 of 3 START sql table model main.fct_funnel ................................... [RUN]
+[0m13:02:18.448926 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_ab_test'
+[0m13:02:18.448926 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_funnel'
+[0m13:02:18.449929 [debug] [Thread-3 (]: Began compiling node model.yazio_funnel.fct_ab_test
+[0m13:02:18.449929 [debug] [Thread-4 (]: Began compiling node model.yazio_funnel.fct_funnel
+[0m13:02:18.452931 [debug] [Thread-3 (]: Writing injected SQL for node "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.456118 [debug] [Thread-4 (]: Writing injected SQL for node "model.yazio_funnel.fct_funnel"
+[0m13:02:18.457117 [debug] [Thread-3 (]: Began executing node model.yazio_funnel.fct_ab_test
+[0m13:02:18.458625 [debug] [Thread-4 (]: Began executing node model.yazio_funnel.fct_funnel
+[0m13:02:18.478194 [debug] [Thread-3 (]: Writing runtime sql for node "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.482020 [debug] [Thread-4 (]: Writing runtime sql for node "model.yazio_funnel.fct_funnel"
+[0m13:02:18.483067 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.483067 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: BEGIN
+[0m13:02:18.484073 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.484073 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:02:18.485257 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: BEGIN
+[0m13:02:18.485838 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.486748 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:02:18.486748 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.488135 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.488135 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_ab_test__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+    );
+  
+  
+[0m13:02:18.489184 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.490185 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_funnel__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+    );
+  
+  
+[0m13:02:18.511111 [debug] [Thread-3 (]: SQL status: OK in 0.022 seconds
+[0m13:02:18.521626 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.522880 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:02:18.533136 [debug] [Thread-3 (]: SQL status: OK in 0.009 seconds
+[0m13:02:18.535138 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.535138 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_ab_test'
+  
+[0m13:02:18.536139 [debug] [Thread-4 (]: SQL status: OK in 0.046 seconds
+[0m13:02:18.537138 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.538007 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.541156 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.541156 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:02:18.542158 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test" rename to "fct_ab_test__dbt_backup"
+[0m13:02:18.543447 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.543447 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.544445 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.548397 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.549397 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_funnel'
+  
+[0m13:02:18.550146 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m13:02:18.551153 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.551153 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.554618 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.558743 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:02:18.559790 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel" rename to "fct_funnel__dbt_backup"
+[0m13:02:18.560378 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.560925 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:02:18.561932 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.565131 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.565131 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m13:02:18.566130 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m13:02:18.568134 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:02:18.569130 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m13:02:18.569130 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.572365 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:02:18.573364 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m13:02:18.573364 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.575365 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: Close
+[0m13:02:18.575365 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:02:18.576364 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4C8CEB50>]}
+[0m13:02:18.577369 [info ] [Thread-3 (]: 2 of 3 OK created sql table model main.fct_ab_test ............................. [[32mOK[0m in 0.13s]
+[0m13:02:18.578369 [debug] [Thread-3 (]: Finished running node model.yazio_funnel.fct_ab_test
+[0m13:02:18.578369 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:02:18.581707 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:02:18.582706 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m13:02:18.584318 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:02:18.586326 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: Close
+[0m13:02:18.586326 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2500a166-6306-44e0-b205-caa628011f66', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4C8C6710>]}
+[0m13:02:18.588045 [info ] [Thread-4 (]: 3 of 3 OK created sql table model main.fct_funnel .............................. [[32mOK[0m in 0.14s]
+[0m13:02:18.589291 [debug] [Thread-4 (]: Finished running node model.yazio_funnel.fct_funnel
+[0m13:02:18.590279 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:18.591788 [debug] [MainThread]: On master: BEGIN
+[0m13:02:18.591788 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:02:18.592798 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:02:18.592798 [debug] [MainThread]: On master: COMMIT
+[0m13:02:18.593798 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:02:18.593798 [debug] [MainThread]: On master: COMMIT
+[0m13:02:18.594798 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:02:18.594798 [debug] [MainThread]: On master: Close
+[0m13:02:18.596183 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:02:18.596517 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m13:02:18.596517 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m13:02:18.597525 [debug] [MainThread]: Connection 'model.yazio_funnel.stg_events' was properly closed.
+[0m13:02:18.597525 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_ab_test' was properly closed.
+[0m13:02:18.598524 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_funnel' was properly closed.
+[0m13:02:18.598524 [info ] [MainThread]: 
+[0m13:02:18.599524 [info ] [MainThread]: Finished running 2 table models, 1 view model in 0 hours 0 minutes and 0.50 seconds (0.50s).
+[0m13:02:18.601206 [debug] [MainThread]: Command end result
+[0m13:02:18.624362 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:02:18.627342 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:02:18.634721 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m13:02:18.635721 [info ] [MainThread]: 
+[0m13:02:18.636334 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:02:18.637374 [info ] [MainThread]: 
+[0m13:02:18.638093 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m13:02:18.638415 [debug] [MainThread]: Command `dbt run` succeeded at 13:02:18.638415 after 1.71 seconds
+[0m13:02:18.639421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F49A40BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F447CF090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F4951B290>]}
+[0m13:02:18.639421 [debug] [MainThread]: Flushing usage events
+[0m13:02:19.191328 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:12:00.847638 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F575EF5850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F574C57390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F575EC8310>]}
+
+
+============================== 13:12:00.850642 | 16529e4b-c661-4af3-b032-7b9a3ccd82d9 ==============================
+[0m13:12:00.850642 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:12:00.851641 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'invocation_command': 'dbt run --profiles-dir .', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:12:01.145628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F575EF7950>]}
+[0m13:12:01.213347 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5716103D0>]}
+[0m13:12:01.216348 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:12:01.590581 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m13:12:01.718637 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:12:01.719638 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:12:01.719638 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:12:01.752972 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5761B1790>]}
+[0m13:12:01.821508 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:12:01.823505 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:12:01.848020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5763802D0>]}
+[0m13:12:01.848020 [info ] [MainThread]: Found 3 models, 475 macros
+[0m13:12:01.849165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F57631A150>]}
+[0m13:12:01.851171 [info ] [MainThread]: 
+[0m13:12:01.851171 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:12:01.852171 [info ] [MainThread]: 
+[0m13:12:01.852171 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:12:01.864172 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m13:12:02.016305 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m13:12:02.017308 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m13:12:02.017308 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:12:02.048824 [debug] [ThreadPool]: SQL status: OK in 0.031 seconds
+[0m13:12:02.049825 [debug] [ThreadPool]: On list_events: Close
+[0m13:12:02.050824 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m13:12:02.050824 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m13:12:02.057824 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:12:02.057824 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m13:12:02.058826 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:12:02.059837 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:12:02.060824 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:12:02.060824 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m13:12:02.061824 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:12:02.061824 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:12:02.062824 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m13:12:02.062824 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:12:02.063823 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:12:02.064847 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:12:02.065825 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:12:02.065825 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:12:02.066825 [debug] [ThreadPool]: On create_events_main: Close
+[0m13:12:02.067741 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m13:12:02.073749 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:12:02.074746 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m13:12:02.074746 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:12:02.075746 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:12:02.075746 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:12:02.076746 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m13:12:02.079745 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m13:12:02.080746 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m13:12:02.081747 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m13:12:02.082746 [debug] [ThreadPool]: On list_events_main: Close
+[0m13:12:02.083749 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F57631A150>]}
+[0m13:12:02.083749 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:12:02.084746 [debug] [MainThread]: On master: BEGIN
+[0m13:12:02.084746 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:12:02.085777 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:12:02.085777 [debug] [MainThread]: On master: COMMIT
+[0m13:12:02.086747 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:12:02.086747 [debug] [MainThread]: On master: COMMIT
+[0m13:12:02.087746 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:12:02.087746 [debug] [MainThread]: On master: Close
+[0m13:12:02.093022 [debug] [Thread-1 (]: Began running node model.yazio_funnel.stg_events
+[0m13:12:02.093022 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m13:12:02.094022 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.yazio_funnel.stg_events'
+[0m13:12:02.095023 [debug] [Thread-1 (]: Began compiling node model.yazio_funnel.stg_events
+[0m13:12:02.101023 [debug] [Thread-1 (]: Writing injected SQL for node "model.yazio_funnel.stg_events"
+[0m13:12:02.102023 [debug] [Thread-1 (]: Began executing node model.yazio_funnel.stg_events
+[0m13:12:02.132569 [debug] [Thread-1 (]: Writing runtime sql for node "model.yazio_funnel.stg_events"
+[0m13:12:02.133539 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:12:02.134539 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: BEGIN
+[0m13:12:02.134539 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:12:02.135551 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:12:02.136539 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:12:02.136539 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m13:12:02.137542 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:12:02.144066 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:12:02.145063 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m13:12:02.146064 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:12:02.157115 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:12:02.158139 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:12:02.158139 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: COMMIT
+[0m13:12:02.162116 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:12:02.167112 [debug] [Thread-1 (]: Using duckdb connection "model.yazio_funnel.stg_events"
+[0m13:12:02.168115 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m13:12:02.169112 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:12:02.172112 [debug] [Thread-1 (]: On model.yazio_funnel.stg_events: Close
+[0m13:12:02.174112 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5768D85D0>]}
+[0m13:12:02.175112 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.08s]
+[0m13:12:02.176130 [debug] [Thread-1 (]: Finished running node model.yazio_funnel.stg_events
+[0m13:12:02.178113 [debug] [Thread-3 (]: Began running node model.yazio_funnel.fct_ab_test
+[0m13:12:02.179117 [debug] [Thread-4 (]: Began running node model.yazio_funnel.fct_funnel
+[0m13:12:02.180119 [info ] [Thread-3 (]: 2 of 3 START sql table model main.fct_ab_test .................................. [RUN]
+[0m13:12:02.181113 [info ] [Thread-4 (]: 3 of 3 START sql table model main.fct_funnel ................................... [RUN]
+[0m13:12:02.182121 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_ab_test'
+[0m13:12:02.182121 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.yazio_funnel.fct_funnel'
+[0m13:12:02.183112 [debug] [Thread-3 (]: Began compiling node model.yazio_funnel.fct_ab_test
+[0m13:12:02.183112 [debug] [Thread-4 (]: Began compiling node model.yazio_funnel.fct_funnel
+[0m13:12:02.186110 [debug] [Thread-3 (]: Writing injected SQL for node "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.190112 [debug] [Thread-4 (]: Writing injected SQL for node "model.yazio_funnel.fct_funnel"
+[0m13:12:02.191120 [debug] [Thread-3 (]: Began executing node model.yazio_funnel.fct_ab_test
+[0m13:12:02.207326 [debug] [Thread-4 (]: Began executing node model.yazio_funnel.fct_funnel
+[0m13:12:02.211329 [debug] [Thread-3 (]: Writing runtime sql for node "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.215327 [debug] [Thread-4 (]: Writing runtime sql for node "model.yazio_funnel.fct_funnel"
+[0m13:12:02.217328 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.217328 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:12:02.217328 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: BEGIN
+[0m13:12:02.218326 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: BEGIN
+[0m13:12:02.219326 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:12:02.219326 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:12:02.220326 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:12:02.221354 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:12:02.221354 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.222325 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:12:02.222325 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_ab_test__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+    );
+  
+  
+[0m13:12:02.223324 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+  
+    
+    
+
+    create  table
+      "events"."main"."fct_funnel__dbt_tmp"
+  
+    as (
+      WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+    );
+  
+  
+[0m13:12:02.245842 [debug] [Thread-3 (]: SQL status: OK in 0.022 seconds
+[0m13:12:02.249843 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.249843 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m13:12:02.250843 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:12:02.256841 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:12:02.256841 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.257840 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: COMMIT
+[0m13:12:02.264845 [debug] [Thread-3 (]: SQL status: OK in 0.005 seconds
+[0m13:12:02.269846 [debug] [Thread-3 (]: Using duckdb connection "model.yazio_funnel.fct_ab_test"
+[0m13:12:02.270842 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m13:12:02.271846 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:12:02.274847 [debug] [Thread-3 (]: On model.yazio_funnel.fct_ab_test: Close
+[0m13:12:02.275839 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5765C85D0>]}
+[0m13:12:02.276854 [info ] [Thread-3 (]: 2 of 3 OK created sql table model main.fct_ab_test ............................. [[32mOK[0m in 0.09s]
+[0m13:12:02.278841 [debug] [Thread-3 (]: Finished running node model.yazio_funnel.fct_ab_test
+[0m13:12:02.282489 [debug] [Thread-4 (]: SQL status: OK in 0.058 seconds
+[0m13:12:02.286488 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:12:02.287490 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m13:12:02.288490 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:12:02.290487 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:12:02.290487 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:12:02.291490 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: COMMIT
+[0m13:12:02.292928 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:12:02.295935 [debug] [Thread-4 (]: Using duckdb connection "model.yazio_funnel.fct_funnel"
+[0m13:12:02.295935 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "yazio_funnel", "target_name": "dev", "node_id": "model.yazio_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m13:12:02.296934 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:12:02.298964 [debug] [Thread-4 (]: On model.yazio_funnel.fct_funnel: Close
+[0m13:12:02.298964 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '16529e4b-c661-4af3-b032-7b9a3ccd82d9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F577A17C90>]}
+[0m13:12:02.299934 [info ] [Thread-4 (]: 3 of 3 OK created sql table model main.fct_funnel .............................. [[32mOK[0m in 0.12s]
+[0m13:12:02.300937 [debug] [Thread-4 (]: Finished running node model.yazio_funnel.fct_funnel
+[0m13:12:02.301937 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:12:02.302934 [debug] [MainThread]: On master: BEGIN
+[0m13:12:02.302934 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:12:02.303939 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:12:02.304933 [debug] [MainThread]: On master: COMMIT
+[0m13:12:02.304933 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:12:02.305934 [debug] [MainThread]: On master: COMMIT
+[0m13:12:02.305934 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:12:02.306934 [debug] [MainThread]: On master: Close
+[0m13:12:02.306934 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:12:02.307933 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m13:12:02.307933 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m13:12:02.308934 [debug] [MainThread]: Connection 'model.yazio_funnel.stg_events' was properly closed.
+[0m13:12:02.308934 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_ab_test' was properly closed.
+[0m13:12:02.308934 [debug] [MainThread]: Connection 'model.yazio_funnel.fct_funnel' was properly closed.
+[0m13:12:02.309938 [info ] [MainThread]: 
+[0m13:12:02.310938 [info ] [MainThread]: Finished running 2 table models, 1 view model in 0 hours 0 minutes and 0.46 seconds (0.46s).
+[0m13:12:02.311939 [debug] [MainThread]: Command end result
+[0m13:12:02.334644 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:12:02.337646 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:12:02.345678 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m13:12:02.345678 [info ] [MainThread]: 
+[0m13:12:02.346683 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:12:02.347676 [info ] [MainThread]: 
+[0m13:12:02.347676 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m13:12:02.348675 [debug] [MainThread]: Command `dbt run` succeeded at 13:12:02.348675 after 1.63 seconds
+[0m13:12:02.349960 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F574B74B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F576495E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F56F96F090>]}
+[0m13:12:02.350468 [debug] [MainThread]: Flushing usage events
+[0m13:12:02.907155 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:50:35.750085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE20996AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE20927490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE20997650>]}
+
+
+============================== 13:50:35.750085 | 27e43485-07e2-44f3-ba80-fd5ab0793eec ==============================
+[0m13:50:35.750085 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:50:35.750085 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:50:35.750085 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'nutri_funnel'
+[0m13:50:35.750085 [debug] [MainThread]: Command `dbt run` failed at 13:50:35.750085 after 0.14 seconds
+[0m13:50:35.750085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE2091B310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE20918A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE20919350>]}
+[0m13:50:35.759581 [debug] [MainThread]: Flushing usage events
+[0m13:50:36.294553 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:51:26.445229 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB3D76C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB4FA7490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB5015590>]}
+
+
+============================== 13:51:26.445229 | 34054ae6-02aa-414c-914d-4fc9d0628c28 ==============================
+[0m13:51:26.445229 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:51:26.445229 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'use_colors': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kirti\\Documents\\Project\\NutriFlow_Analytics\\dbt_project\\logs'}
+[0m13:51:26.728686 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB5076A90>]}
+[0m13:51:26.793884 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB2FCEC10>]}
+[0m13:51:26.793884 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:51:27.171974 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m13:51:27.235268 [info ] [MainThread]: Unable to do partial parsing because a project dependency has been added
+[0m13:51:27.235268 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB2FE3190>]}
+[0m13:51:28.329388 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.yazio_funnel.staging
+- models.yazio_funnel.marts
+[0m13:51:28.342624 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB52A2850>]}
+[0m13:51:28.408814 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:51:28.410322 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:51:28.424637 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB5068610>]}
+[0m13:51:28.424637 [info ] [MainThread]: Found 3 models, 475 macros
+[0m13:51:28.424637 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB5286550>]}
+[0m13:51:28.438345 [info ] [MainThread]: 
+[0m13:51:28.438345 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:51:28.438345 [info ] [MainThread]: 
+[0m13:51:28.440351 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:51:28.440351 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events'
+[0m13:51:28.566496 [debug] [ThreadPool]: Using duckdb connection "list_events"
+[0m13:51:28.566496 [debug] [ThreadPool]: On list_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "connection_name": "list_events"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"events"'
+    
+  
+  
+[0m13:51:28.566496 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:51:28.610075 [debug] [ThreadPool]: SQL status: OK in 0.030 seconds
+[0m13:51:28.610075 [debug] [ThreadPool]: On list_events: Close
+[0m13:51:28.610075 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_events, now create_events_main)
+[0m13:51:28.610075 [debug] [ThreadPool]: Creating schema "database: "events"
+schema: "main"
+"
+[0m13:51:28.614109 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:51:28.614109 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='events'
+        and type='sqlite'
+    
+  
+[0m13:51:28.614109 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:51:28.614109 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:51:28.614109 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:51:28.614109 [debug] [ThreadPool]: On create_events_main: BEGIN
+[0m13:51:28.614109 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:51:28.614109 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:51:28.614109 [debug] [ThreadPool]: On create_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "connection_name": "create_events_main"} */
+
+    
+    
+        create schema if not exists "events"."main"
+    
+[0m13:51:28.614109 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:51:28.614109 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:51:28.614109 [debug] [ThreadPool]: Using duckdb connection "create_events_main"
+[0m13:51:28.614109 [debug] [ThreadPool]: On create_events_main: COMMIT
+[0m13:51:28.614109 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:51:28.614109 [debug] [ThreadPool]: On create_events_main: Close
+[0m13:51:28.629979 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_events_main'
+[0m13:51:28.629979 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:51:28.629979 [debug] [ThreadPool]: On list_events_main: BEGIN
+[0m13:51:28.629979 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:51:28.629979 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:51:28.629979 [debug] [ThreadPool]: Using duckdb connection "list_events_main"
+[0m13:51:28.629979 [debug] [ThreadPool]: On list_events_main: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "connection_name": "list_events_main"} */
+select
+      'events' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'events'
+  
+[0m13:51:28.629979 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m13:51:28.629979 [debug] [ThreadPool]: On list_events_main: ROLLBACK
+[0m13:51:28.629979 [debug] [ThreadPool]: Failed to rollback 'list_events_main'
+[0m13:51:28.629979 [debug] [ThreadPool]: On list_events_main: Close
+[0m13:51:28.629979 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB4FB1090>]}
+[0m13:51:28.645829 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:51:28.645829 [debug] [MainThread]: On master: BEGIN
+[0m13:51:28.645829 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:51:28.645829 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:51:28.645829 [debug] [MainThread]: On master: COMMIT
+[0m13:51:28.645829 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:51:28.645829 [debug] [MainThread]: On master: COMMIT
+[0m13:51:28.645829 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:51:28.645829 [debug] [MainThread]: On master: Close
+[0m13:51:28.645829 [debug] [Thread-1 (]: Began running node model.nutri_funnel.stg_events
+[0m13:51:28.645829 [info ] [Thread-1 (]: 1 of 3 START sql view model main.stg_events .................................... [RUN]
+[0m13:51:28.645829 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.nutri_funnel.stg_events'
+[0m13:51:28.645829 [debug] [Thread-1 (]: Began compiling node model.nutri_funnel.stg_events
+[0m13:51:28.661670 [debug] [Thread-1 (]: Writing injected SQL for node "model.nutri_funnel.stg_events"
+[0m13:51:28.661670 [debug] [Thread-1 (]: Began executing node model.nutri_funnel.stg_events
+[0m13:51:28.693503 [debug] [Thread-1 (]: Writing runtime sql for node "model.nutri_funnel.stg_events"
+[0m13:51:28.693503 [debug] [Thread-1 (]: Using duckdb connection "model.nutri_funnel.stg_events"
+[0m13:51:28.693503 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: BEGIN
+[0m13:51:28.693503 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:51:28.693503 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.693503 [debug] [Thread-1 (]: Using duckdb connection "model.nutri_funnel.stg_events"
+[0m13:51:28.693503 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.stg_events"} */
+
+  
+  create view "events"."main"."stg_events__dbt_tmp" as (
+    SELECT
+    event_id,
+    user_id,
+    session_id,
+    event_type,
+    variant,
+    device,
+    country,
+    source,
+    CAST(timestamp AS TIMESTAMP) AS event_timestamp,
+    DATE_TRUNC('week', CAST(timestamp AS TIMESTAMP)) AS event_week
+FROM raw_events
+WHERE event_id IS NOT NULL
+  AND user_id IS NOT NULL
+  );
+
+[0m13:51:28.693503 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:51:28.693503 [debug] [Thread-1 (]: Using duckdb connection "model.nutri_funnel.stg_events"
+[0m13:51:28.693503 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.stg_events"} */
+alter view "events"."main"."stg_events" rename to "stg_events__dbt_backup"
+[0m13:51:28.693503 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:51:28.710063 [debug] [Thread-1 (]: Using duckdb connection "model.nutri_funnel.stg_events"
+[0m13:51:28.710063 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.stg_events"} */
+alter view "events"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m13:51:28.710063 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:51:28.725353 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: COMMIT
+[0m13:51:28.725353 [debug] [Thread-1 (]: Using duckdb connection "model.nutri_funnel.stg_events"
+[0m13:51:28.725353 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: COMMIT
+[0m13:51:28.729549 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m13:51:28.729549 [debug] [Thread-1 (]: Using duckdb connection "model.nutri_funnel.stg_events"
+[0m13:51:28.729549 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.stg_events"} */
+
+      drop view if exists "events"."main"."stg_events__dbt_backup" cascade
+    
+[0m13:51:28.729549 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.741013 [debug] [Thread-1 (]: On model.nutri_funnel.stg_events: Close
+[0m13:51:28.741013 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB557D2D0>]}
+[0m13:51:28.741013 [info ] [Thread-1 (]: 1 of 3 OK created sql view model main.stg_events ............................... [[32mOK[0m in 0.10s]
+[0m13:51:28.741013 [debug] [Thread-1 (]: Finished running node model.nutri_funnel.stg_events
+[0m13:51:28.741013 [debug] [Thread-3 (]: Began running node model.nutri_funnel.fct_ab_test
+[0m13:51:28.741013 [debug] [Thread-4 (]: Began running node model.nutri_funnel.fct_funnel
+[0m13:51:28.741013 [info ] [Thread-3 (]: 2 of 3 START sql view model main.fct_ab_test ................................... [RUN]
+[0m13:51:28.741013 [info ] [Thread-4 (]: 3 of 3 START sql view model main.fct_funnel .................................... [RUN]
+[0m13:51:28.741013 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.nutri_funnel.fct_ab_test'
+[0m13:51:28.741013 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.nutri_funnel.fct_funnel'
+[0m13:51:28.741013 [debug] [Thread-3 (]: Began compiling node model.nutri_funnel.fct_ab_test
+[0m13:51:28.741013 [debug] [Thread-4 (]: Began compiling node model.nutri_funnel.fct_funnel
+[0m13:51:28.741013 [debug] [Thread-3 (]: Writing injected SQL for node "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.757007 [debug] [Thread-4 (]: Writing injected SQL for node "model.nutri_funnel.fct_funnel"
+[0m13:51:28.759684 [debug] [Thread-3 (]: Began executing node model.nutri_funnel.fct_ab_test
+[0m13:51:28.762198 [debug] [Thread-3 (]: Writing runtime sql for node "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.762198 [debug] [Thread-4 (]: Began executing node model.nutri_funnel.fct_funnel
+[0m13:51:28.767057 [debug] [Thread-4 (]: Writing runtime sql for node "model.nutri_funnel.fct_funnel"
+[0m13:51:28.767057 [debug] [Thread-3 (]: Using duckdb connection "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.767057 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: BEGIN
+[0m13:51:28.767057 [debug] [Thread-4 (]: Using duckdb connection "model.nutri_funnel.fct_funnel"
+[0m13:51:28.767057 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:51:28.767057 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: BEGIN
+[0m13:51:28.767057 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.767057 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:51:28.772692 [debug] [Thread-3 (]: Using duckdb connection "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.772692 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:51:28.772692 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_ab_test"} */
+
+  
+  create view "events"."main"."fct_ab_test__dbt_tmp" as (
+    WITH base AS (SELECT * FROM "events"."main"."stg_events")
+
+SELECT
+    variant,
+    COUNT(DISTINCT user_id)                                              AS total_users,
+    COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                        THEN user_id END)                                AS reached_paywall,
+    COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                        THEN user_id END)                                AS converted,
+    ROUND(
+        COUNT(DISTINCT CASE WHEN event_type = 'subscription_start'
+                            THEN user_id END) * 100.0
+        / NULLIF(COUNT(DISTINCT CASE WHEN event_type = 'paywall_view'
+                                     THEN user_id END), 0), 2
+    )                                                                    AS conversion_rate_pct
+FROM base
+GROUP BY variant
+  );
+
+[0m13:51:28.772692 [debug] [Thread-4 (]: Using duckdb connection "model.nutri_funnel.fct_funnel"
+[0m13:51:28.772692 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_funnel"} */
+
+  
+  create view "events"."main"."fct_funnel__dbt_tmp" as (
+    WITH base AS (SELECT * FROM "events"."main"."stg_events"),
+
+funnel_order AS (
+    SELECT *,
+        CASE event_type
+            WHEN 'page_view'          THEN 1
+            WHEN 'cta_click'          THEN 2
+            WHEN 'signup_start'       THEN 3
+            WHEN 'signup_complete'    THEN 4
+            WHEN 'onboarding_step_1'  THEN 5
+            WHEN 'onboarding_step_2'  THEN 6
+            WHEN 'onboarding_step_3'  THEN 7
+            WHEN 'paywall_view'       THEN 8
+            WHEN 'subscription_start' THEN 9
+        END AS step_order
+    FROM base
+)
+
+SELECT
+    event_type,
+    step_order,
+    device,
+    country,
+    source,
+    COUNT(DISTINCT user_id)   AS users,
+    COUNT(DISTINCT session_id) AS sessions
+FROM funnel_order
+GROUP BY 1, 2, 3, 4, 5
+ORDER BY step_order
+  );
+
+[0m13:51:28.772692 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.772692 [debug] [Thread-3 (]: Using duckdb connection "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.772692 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m13:51:28.772692 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_ab_test"} */
+alter table "events"."main"."fct_ab_test" rename to "fct_ab_test__dbt_backup"
+[0m13:51:28.783424 [debug] [Thread-4 (]: Using duckdb connection "model.nutri_funnel.fct_funnel"
+[0m13:51:28.783424 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_funnel"} */
+alter table "events"."main"."fct_funnel" rename to "fct_funnel__dbt_backup"
+[0m13:51:28.783424 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.783424 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:51:28.788534 [debug] [Thread-3 (]: Using duckdb connection "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.791144 [debug] [Thread-4 (]: Using duckdb connection "model.nutri_funnel.fct_funnel"
+[0m13:51:28.791144 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_ab_test"} */
+alter view "events"."main"."fct_ab_test__dbt_tmp" rename to "fct_ab_test"
+[0m13:51:28.791144 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_funnel"} */
+alter view "events"."main"."fct_funnel__dbt_tmp" rename to "fct_funnel"
+[0m13:51:28.791144 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:51:28.791144 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.791144 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: COMMIT
+[0m13:51:28.791144 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: COMMIT
+[0m13:51:28.791144 [debug] [Thread-3 (]: Using duckdb connection "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.791144 [debug] [Thread-4 (]: Using duckdb connection "model.nutri_funnel.fct_funnel"
+[0m13:51:28.798839 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: COMMIT
+[0m13:51:28.798839 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: COMMIT
+[0m13:51:28.798839 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:51:28.804203 [debug] [Thread-3 (]: Using duckdb connection "model.nutri_funnel.fct_ab_test"
+[0m13:51:28.804203 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m13:51:28.806460 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_ab_test"} */
+
+      drop table if exists "events"."main"."fct_ab_test__dbt_backup" cascade
+    
+[0m13:51:28.806460 [debug] [Thread-4 (]: Using duckdb connection "model.nutri_funnel.fct_funnel"
+[0m13:51:28.806460 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "nutri_funnel", "target_name": "dev", "node_id": "model.nutri_funnel.fct_funnel"} */
+
+      drop table if exists "events"."main"."fct_funnel__dbt_backup" cascade
+    
+[0m13:51:28.810346 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:51:28.810346 [debug] [Thread-3 (]: On model.nutri_funnel.fct_ab_test: Close
+[0m13:51:28.812238 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:51:28.812238 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB6CBCBD0>]}
+[0m13:51:28.812238 [debug] [Thread-4 (]: On model.nutri_funnel.fct_funnel: Close
+[0m13:51:28.812238 [info ] [Thread-3 (]: 2 of 3 OK created sql view model main.fct_ab_test .............................. [[32mOK[0m in 0.07s]
+[0m13:51:28.812238 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '34054ae6-02aa-414c-914d-4fc9d0628c28', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB6CBF350>]}
+[0m13:51:28.812238 [debug] [Thread-3 (]: Finished running node model.nutri_funnel.fct_ab_test
+[0m13:51:28.812238 [info ] [Thread-4 (]: 3 of 3 OK created sql view model main.fct_funnel ............................... [[32mOK[0m in 0.07s]
+[0m13:51:28.812238 [debug] [Thread-4 (]: Finished running node model.nutri_funnel.fct_funnel
+[0m13:51:28.819943 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:51:28.819943 [debug] [MainThread]: On master: BEGIN
+[0m13:51:28.819943 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:51:28.819943 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:51:28.819943 [debug] [MainThread]: On master: COMMIT
+[0m13:51:28.819943 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:51:28.819943 [debug] [MainThread]: On master: COMMIT
+[0m13:51:28.819943 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:51:28.819943 [debug] [MainThread]: On master: Close
+[0m13:51:28.819943 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:51:28.819943 [debug] [MainThread]: Connection 'create_events_main' was properly closed.
+[0m13:51:28.819943 [debug] [MainThread]: Connection 'list_events_main' was properly closed.
+[0m13:51:28.819943 [debug] [MainThread]: Connection 'model.nutri_funnel.stg_events' was properly closed.
+[0m13:51:28.819943 [debug] [MainThread]: Connection 'model.nutri_funnel.fct_ab_test' was properly closed.
+[0m13:51:28.819943 [debug] [MainThread]: Connection 'model.nutri_funnel.fct_funnel' was properly closed.
+[0m13:51:28.819943 [info ] [MainThread]: 
+[0m13:51:28.819943 [info ] [MainThread]: Finished running 3 view models in 0 hours 0 minutes and 0.38 seconds (0.38s).
+[0m13:51:28.819943 [debug] [MainThread]: Command end result
+[0m13:51:28.835724 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\manifest.json
+[0m13:51:28.851524 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\semantic_manifest.json
+[0m13:51:28.851524 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kirti\Documents\Project\NutriFlow_Analytics\dbt_project\target\run_results.json
+[0m13:51:28.851524 [info ] [MainThread]: 
+[0m13:51:28.851524 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:51:28.851524 [info ] [MainThread]: 
+[0m13:51:28.851524 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m13:51:28.851524 [debug] [MainThread]: Command `dbt run` succeeded at 13:51:28.851524 after 2.55 seconds
+[0m13:51:28.851524 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AAEE31090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB3C91A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020AB3124D10>]}
+[0m13:51:28.851524 [debug] [MainThread]: Flushing usage events
+[0m13:51:29.431045 [debug] [MainThread]: An error was encountered while trying to flush usage events

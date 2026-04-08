@@ -1,0 +1,7 @@
+nutri_funnel:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: C:\Users\kirti\Documents\Project\NutriFlow_Analytics\data\events.duckdb
+      threads: 4

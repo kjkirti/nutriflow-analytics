@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.pyc
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# DuckDB (large binary files — commit only if under 50MB)
+# Uncomment the line below to exclude DuckDB from git
+# *.duckdb
+
+# Large data files
+data/*.csv
+data/*.parquet
+data/*.json
+
+# ML model files (large — consider git-lfs)
+# ml/*.pkl
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Credentials and secrets
+*.env
+.env.*
+secrets.toml
+config.ini
+credentials.json

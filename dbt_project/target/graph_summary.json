@@ -1,0 +1,1 @@
+{"_invocation_id": "34054ae6-02aa-414c-914d-4fc9d0628c28", "linked": {"0": {"name": "model.nutri_funnel.fct_ab_test", "type": "model"}, "1": {"name": "model.nutri_funnel.stg_events", "type": "model", "succ": [0, 2]}, "2": {"name": "model.nutri_funnel.fct_funnel", "type": "model"}}}
